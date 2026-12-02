@@ -3,7 +3,11 @@
 # Nguyen Viet Anh
 
 **Data Engineer · Applied Machine Learning · Model Evaluation**  
-Ho Chi Minh City, Vietnam · Computer Science graduate, Ho Chi Minh City University of Technology (HCMUT), VNU-HCM — graduated Nov 2026
+Ho Chi Minh City, Vietnam
+
+**Education:** Graduated in Computer Science, November 2026 — Ho Chi Minh City University of Technology (HCMUT), Vietnam National University Ho Chi Minh City (VNU-HCM).
+
+**Học vấn:** Tốt nghiệp ngành Khoa học Máy tính, tháng 11/2026 — Trường Đại học Bách khoa, Đại học Quốc gia Thành phố Hồ Chí Minh.
 
 I work as a Data Engineer at OSAS Joint Stock Company, building Oracle ETL and Python data pipelines. My personal and academic projects explore model evaluation, OCR and reproducible experiments. The projects below link to source code, runnable notebooks and documented results.
 
